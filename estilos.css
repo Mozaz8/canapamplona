@@ -92,6 +92,16 @@ html.js .logo-fijo { position: fixed; }
   line-height: 1.276;
   text-align: center; text-transform: uppercase;
 }
+.titular {
+  position: absolute; z-index: 3;
+  top: calc(176 * var(--u)); left: 0; right: 0;
+  margin: 0; padding: 0 16px;
+  font-size: max(12px, calc(22 * var(--u)));
+  font-weight: 400;
+  line-height: 1.276;
+  letter-spacing: .04em;
+  text-align: center; text-transform: uppercase;
+}
 .reservar {
   position: absolute; z-index: 3;
   top: calc(741 * var(--u)); left: 50%;
@@ -307,6 +317,7 @@ html.cargando .logo-fijo { opacity: 0; }
 }
 @keyframes latido { 0%, 100% { transform: none; } 45% { transform: scale(1.045, .965); } }
 /* entrada del resto de la portada al terminar */
+html.entra .titular  { animation: sube .7s .1s both; }
 html.entra .lema     { animation: sube .7s .15s both; }
 html.entra .reservar { animation: sube .7s .25s both; }
 html.entra .flecha   { animation: sube .7s .35s both; }
@@ -399,6 +410,7 @@ html.entra .platos   { animation: aparece .9s .2s both; }
   .sonda-logo { height: calc(82 * var(--u)); }
   #carta, #contacto { scroll-margin-top: calc(48 * var(--u)); }
   .portada { height: calc(417 * var(--u)); }
+  .titular { top: calc(64 * var(--u)); font-size: max(10.5px, calc(10.5 * var(--u))); letter-spacing: .02em; }
   .lema { top: calc(227 * var(--u)); font-size: max(12px, calc(13.67 * var(--u))); }
   .reservar {
     top: calc(285.04 * var(--u));
